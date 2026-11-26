@@ -143,7 +143,7 @@ export default function HomeOpening() {
           ref={face1MeasureRef}
           className="font-grith whitespace-nowrap text-[240px] uppercase"
         >
-          Creative Technologist
+          Gabriel Richardson
         </span>
 
         <span
