@@ -16,15 +16,15 @@ export const projects: Project[] = [
     ],
     railCopy: {
       question:
-        "How do you encourage young festival goers back to Glastonbury without changing the line-up?",
+        "How do you encourage young festival go-ers back to Glastonbury without changing the line-up?",
       body:
-        "We built a collection based video game tied to their existing app, that automatically builds your Glastonbury experience as you dance, explore, and make memories to keep.",
+        "We built a collection based video game tied to their existing app, that automatically builds your Glastonbury experience as you dance, explore, and make memories.",
       close:
-        "Keep the app all year, keep the memories close, and keep next year's ticket drops rolling in. Win win.",
+        "Keep the app all year, keep the memories close, and keep next year's ticket sale notifications rolling in. Win win.",
     },
   },
   {
-    slug: "ambroise-digital-gallery",
+    slug: "volla",
     title: "LiDAR  Based  Digital  Gallery  Spaces",
     category: "Case study block",
     note: "A digital platform concept built to help emerging artists present and sell work through interactive spatial environments.",
@@ -39,7 +39,7 @@ export const projects: Project[] = [
     ],
      railCopy: {
       body:
-        "In response to observations of limitations for young artists using Instagram to promote their work, I prototyped a digital product offering mobile first, customisable 3D gallery spaces and quick connectivity to promote their channels.",
+        "Based on observations of limitations for young artists using Instagram to promote their work, I prototyped a digital product offering mobile first, customisable 3D gallery spaces and quick connectivity to promote their channels.",
       close:
         "This was well received in pitches and at the Kingston School of Art’s Gallery Show.",
     },

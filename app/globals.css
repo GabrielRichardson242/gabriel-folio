@@ -47,7 +47,7 @@ body {
 }
 
 .font-abril {
-  font-family: var(--font-abril-fatface), Georgia, "Times New Roman", serif;
+  font-family: var(--font-abril), Georgia, "Times New Roman", serif;
 }
 
 .font-eaves {
@@ -76,13 +76,6 @@ body {
   font-family: "Gildent", system-ui, sans-serif;
 }
 
-@font-face {
-  font-family: var(--font-grith),sans-serif;
-  src: url("/fonts/Grith.otf") format("opentype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
 
 .font-grith {
   font-family: var(--font-grith), sans-serif;
@@ -110,6 +103,47 @@ body {
 
 .font-kalmansk {
   font-family: "Kalmansk", sans-serif;
+}
+
+@font-face {
+  font-family: "Charter";
+  src: url("/fonts/CharterBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-charter {
+  font-family: "Charter", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono/IBMPlexMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono/IBMPlexMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono/IBMPlexMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-ibm-mono {
+  font-family: "IBM Plex Mono", monospace;
 }
 
 .project-tile-overlay {
